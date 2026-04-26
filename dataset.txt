@@ -1,0 +1,15 @@
+Base Dataset Source:
+https://www.kaggle.com/datasets/computingvictor/transactions-fraud-datasets
+
+Dataset Name:
+Financial Transactions Fraud Detection Dataset
+
+Project Usage Note:
+The original Kaggle dataset was synthetically scaled and behaviorally expanded within Databricks to simulate enterprise-grade daily banking transaction ingestion of approximately 1.13 million records.
+
+Synthetic Enhancements Applied:
+- Customer duplication with transaction variance
+- Merchant behavioral fraud distribution
+- Transaction channel risk simulation
+- Country risk distribution
+- Daily raw feed generation for workflow scheduling
